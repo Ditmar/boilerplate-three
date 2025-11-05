@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Three.js - Esfera con Controles</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Arial', sans-serif;
+        }
+        
+        canvas {
+            display: block;
+        }
+        
+        .controls-info {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: white;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 14px;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+        
+        .controls-info h3 {
+            margin: 0 0 10px 0;
+            color: #4fc3f7;
+        }
+        
+        .controls-info p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="controls-info">
+        <h3>🎮 Controles</h3>
+        <p>🖱️ <strong>Click + Arrastrar:</strong> Rotar cámara</p>
+        <p>🖱️ <strong>Rueda del ratón:</strong> Zoom</p>
+        <p>🖱️ <strong>Click derecho + Arrastrar:</strong> Mover cámara</p>
+    </div>
+    
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
